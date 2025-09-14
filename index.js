@@ -5,7 +5,7 @@ function search(){
     console.log(input);
     let movietitle = input.value;
     console.log(" Searching for " + movietitle);
-    let url = "http://www.omdbapi.com/?apikey=" + omdbkey + "&t="+ movietitle +" ";
+    let url = "https://www.omdbapi.com/?apikey=" + omdbkey + "&t="+ movietitle +" ";
 
     let httprequest  = new XMLHttpRequest();
     httprequest.open('GET',url);
